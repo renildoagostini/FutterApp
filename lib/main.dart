@@ -110,13 +110,13 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
-            const Text('You have pushed the button this many times:'),
+            const Text('Você apertou o botão tantas vezes:'),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
-            TextButton(onPressed: _incrementCounter, child: Text('Increment')),
-            TextButton(onPressed: _decrementCounter, child: Text('Decrement')),
+            TextButton(onPressed: _incrementCounter, child: Text('Incrementar')),
+            TextButton(onPressed: _decrementCounter, child: Text('Decrementar')),
 
           ],
         ),
